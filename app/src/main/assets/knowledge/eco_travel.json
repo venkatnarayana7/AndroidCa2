@@ -1,0 +1,14 @@
+[
+  {
+    "id": "eco_001",
+    "title": "Eco score usage",
+    "chunk": "In SmartTour360, eco score is part of destination ranking and should be considered together with safety, rating, and route practicality. High eco score alone should not override a poor live safety signal.",
+    "tags": ["eco", "ranking", "safety", "destination"]
+  },
+  {
+    "id": "eco_002",
+    "title": "Sustainable planning",
+    "chunk": "A practical eco-aware trip in SmartTour360 usually means fewer jumps, one stable base stay, and choosing destinations that already align with the user's preferred travel style and live recommendation mix.",
+    "tags": ["eco", "trip", "planning", "stay"]
+  }
+]

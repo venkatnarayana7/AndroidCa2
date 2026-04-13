@@ -1,0 +1,26 @@
+[
+  {
+    "id": "app_home_001",
+    "title": "Home screen",
+    "chunk": "The SmartTour360 home screen is the live dashboard. It refreshes destination signals, shows top destinations, eco picks, a safety spotlight, featured hotels, and a trip snapshot when the user has saved stops or stays.",
+    "tags": ["home", "dashboard", "recommendations", "safety", "hotels"]
+  },
+  {
+    "id": "app_booking_001",
+    "title": "Booking Portal",
+    "chunk": "The Booking Portal in SmartTour360 has train, flight, and bus tabs. Train booking is the strongest live integration right now through eRail and IRCTC handoff. Flight and bus flows currently provide structured search and handoff patterns but are not backed by full live providers.",
+    "tags": ["booking", "train", "flight", "bus", "irctc", "erail"]
+  },
+  {
+    "id": "app_trips_001",
+    "title": "Trip planner",
+    "chunk": "The Trips section combines saved destinations and hotel stays into one simple route with duration, transport, stay, and total budget estimates. Users can also generate a concise day-by-day plan from the travel assistant.",
+    "tags": ["trip", "planner", "itinerary", "budget"]
+  },
+  {
+    "id": "app_bookings_001",
+    "title": "Cart and bookings",
+    "chunk": "SmartTour360 currently supports a local cart and bookings flow for hotel stays. Users can add hotels to cart, review totals, place an order, and view generated booking history inside the app.",
+    "tags": ["cart", "bookings", "orders", "hotel"]
+  }
+]

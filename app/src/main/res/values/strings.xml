@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartTour360</string>
+    <string name="back">Back</string>
+    <string name="share">Share</string>
+    <string name="close">Close</string>
+</resources>

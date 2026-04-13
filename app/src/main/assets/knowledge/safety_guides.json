@@ -1,0 +1,14 @@
+[
+  {
+    "id": "safety_001",
+    "title": "Safety-first guidance",
+    "chunk": "SmartTour360 safety guidance should stay grounded in the app's live flag, destination detail screen, and current recommendation signals. Users should prefer daytime arrival, central stays, and verified transport when caution is elevated.",
+    "tags": ["safety", "arrival", "transport", "flag"]
+  },
+  {
+    "id": "safety_002",
+    "title": "Location-aware banner",
+    "chunk": "The Home screen can show a location-aware safety banner based on the user's current city match and the app's live destination catalog. This helps the assistant suggest checking Home for immediate local context.",
+    "tags": ["location", "home", "safety", "banner"]
+  }
+]

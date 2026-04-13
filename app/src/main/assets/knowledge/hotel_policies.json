@@ -1,0 +1,14 @@
+[
+  {
+    "id": "hotel_001",
+    "title": "Hotel flow",
+    "chunk": "Hotels in SmartTour360 currently work through curated app content. Users can open hotel detail, add a stay to Trips, and add a hotel to cart for a local checkout-like flow.",
+    "tags": ["hotel", "cart", "trip", "detail"]
+  },
+  {
+    "id": "hotel_002",
+    "title": "Budget guidance",
+    "chunk": "For hotel budget control, SmartTour360 works best when the user keeps one base stay near the main stop instead of creating too many intercity jumps. This usually makes the trip summary more practical.",
+    "tags": ["hotel", "budget", "stay", "trip"]
+  }
+]

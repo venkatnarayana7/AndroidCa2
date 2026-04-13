@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:background="@drawable/bg_panel"
+    android:padding="16dp"
+    android:text="Eco-Smart Recommendations&#10;Sustainability ranking, carbon estimates, and responsible tourism suggestions."
+    android:textColor="@color/text_secondary"
+    android:textSize="15sp" />

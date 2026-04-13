@@ -1,0 +1,31 @@
+{
+  "catalog": "Crime in India - 2023",
+  "citySourceUrl": "https://www.data.gov.in/files/ogdpv2dms/s3fs-public/NCRB_CII_2023_Table_1C.4_0.csv",
+  "stateSourceUrl": "https://www.data.gov.in/files/ogdpv2dms/s3fs-public/NCRB_CII_2023_Table_1C.2_0.csv",
+  "cities": [
+    { "name": "Hyderabad", "region": "Telangana", "totalViolentCrimes": 1483 },
+    { "name": "Jaipur", "region": "Rajasthan", "totalViolentCrimes": 2080 },
+    { "name": "Kochi", "region": "Kerala", "totalViolentCrimes": 555 },
+    { "name": "Kolkata", "region": "West Bengal", "totalViolentCrimes": 919 }
+  ],
+  "states": [
+    { "name": "Assam", "totalViolentCrimes": 11552 },
+    { "name": "Goa", "totalViolentCrimes": 363 },
+    { "name": "Himachal Pradesh", "totalViolentCrimes": 1869 },
+    { "name": "Jammu and Kashmir", "totalViolentCrimes": 2446 },
+    { "name": "Karnataka", "totalViolentCrimes": 17902 },
+    { "name": "Kerala", "totalViolentCrimes": 10255 },
+    { "name": "Ladakh", "totalViolentCrimes": 16 },
+    { "name": "Meghalaya", "totalViolentCrimes": 483 },
+    { "name": "Odisha", "totalViolentCrimes": 31749 },
+    { "name": "Puducherry", "totalViolentCrimes": 247 },
+    { "name": "Punjab", "totalViolentCrimes": 6193 },
+    { "name": "Rajasthan", "totalViolentCrimes": 24659 },
+    { "name": "Sikkim", "totalViolentCrimes": 107 },
+    { "name": "Tamil Nadu", "totalViolentCrimes": 11302 },
+    { "name": "Telangana", "totalViolentCrimes": 10069 },
+    { "name": "Uttar Pradesh", "totalViolentCrimes": 49453 },
+    { "name": "Uttarakhand", "totalViolentCrimes": 3570 },
+    { "name": "West Bengal", "totalViolentCrimes": 46838 }
+  ]
+}

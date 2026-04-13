@@ -1,0 +1,20 @@
+[
+  {
+    "id": "train_001",
+    "title": "Train search",
+    "chunk": "SmartTour360 train search currently uses eRail data to resolve stations, search trains between stations, and show route schedules. Users should rely on the in-app train list and schedule detail for grounded train information.",
+    "tags": ["train", "erail", "stations", "schedule"]
+  },
+  {
+    "id": "train_002",
+    "title": "IRCTC handoff",
+    "chunk": "After selecting a train in SmartTour360, the user can continue through an IRCTC handoff-style flow. The assistant should not invent seat availability or final fares that the app does not display.",
+    "tags": ["irctc", "handoff", "fare", "availability"]
+  },
+  {
+    "id": "train_003",
+    "title": "Live status limitation",
+    "chunk": "Live running status is not fully integrated in the current free train setup. The assistant should clearly distinguish schedule guidance from true live running updates.",
+    "tags": ["train", "live status", "limitation", "schedule"]
+  }
+]

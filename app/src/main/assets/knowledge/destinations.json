@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dest_jaipur_001",
+    "destination": "Jaipur",
+    "chunk": "Jaipur is one of SmartTour360's core heritage destinations. It works well for travelers interested in forts, palaces, and classic Rajasthan circuits. A practical in-app next step is pairing Jaipur with another stop in Trips for a multi-city route.",
+    "tags": ["jaipur", "heritage", "rajasthan", "trip"]
+  },
+  {
+    "id": "dest_manali_001",
+    "destination": "Manali",
+    "chunk": "Manali fits adventure and mountain-focused travel styles in SmartTour360. It is a strong option when the user's profile favors nature or adventure and the live safety flag remains stable.",
+    "tags": ["manali", "adventure", "mountain", "nature"]
+  },
+  {
+    "id": "dest_varanasi_001",
+    "destination": "Varanasi",
+    "chunk": "Varanasi is a heritage-heavy destination in the app's catalog and often matches travelers looking for culture, rituals, and historic city experiences. It is best handled as a deliberate stop rather than a rushed add-on.",
+    "tags": ["varanasi", "heritage", "culture", "city"]
+  },
+  {
+    "id": "dest_kochi_001",
+    "destination": "Kochi",
+    "chunk": "Kochi is one of the coastal destinations in SmartTour360's catalog. It can be a good fit for travelers who want a lighter coastal stop while still keeping access to hotels and onward transport.",
+    "tags": ["kochi", "coastal", "kerala", "hotels"]
+  }
+]

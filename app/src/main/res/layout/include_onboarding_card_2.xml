@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:background="@drawable/bg_panel"
+    android:padding="16dp"
+    android:text="Blockchain-Verified Travel&#10;Safety evaluations and acknowledgements linked to immutable blockchain references."
+    android:textColor="@color/text_secondary"
+    android:textSize="15sp" />
